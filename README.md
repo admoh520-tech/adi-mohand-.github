@@ -1,0 +1,1 @@
+https://regex-generator.app/#s=eyJ2IjoxLCJwYXR0ZXJuIjoiIiwiZmxhZ3MiOiJnbSIsInRhYiI6Im1hdGNoIiwidGV4dCI6IiIsInJlcGxhY2VtZW50IjoiIiwiZXhhbXBsZXMiOiIiLCJmbGF2b3IiOiJqYXZhc2NyaXB0IiwidGV4dHMiOlsiIl19
